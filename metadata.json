@@ -1,0 +1,6 @@
+{
+  "name": "The Wilds",
+  "description": "The Wilds: a 3D survival game for the browser, built with Babylon.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
